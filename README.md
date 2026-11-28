@@ -15,3 +15,5 @@ The hip pictured here, pivots around the body, as well as rotates the upper leg.
 
 <img width="612" height="322" alt="Screenshot 2026-11-26 185750" src="https://github.com/user-attachments/assets/19633dd2-9008-4c71-9409-2f9a8ffc3634" />
 
+
+The software, is not yet complete as of submitting for design review. I am running out of time, and so need to submit for parts to come in time to finish and be able to travel to China with Hack Club. I will be working on every day in the future while parts are coming. 
